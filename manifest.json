@@ -1,8 +1,10 @@
 {
+  "id": "./",
   "name": "Karjan Bazar",
   "short_name": "Karjan Bazar",
   "description": "Shop Locally • Grow Locally",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#e8f5ed",
   "theme_color": "#147a50",
