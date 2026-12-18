@@ -8,12 +8,18 @@
   "display": "standalone",
   "background_color": "#e8f5ed",
   "theme_color": "#147a50",
-  "icons": [
-    {
-      "src": "images/karjan-logo.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+"icons": [
+  {
+    "src": "images/karjan-logo.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "images/karjan-logo (2) (2).png",
+    "sizes": "250x250",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
 }
