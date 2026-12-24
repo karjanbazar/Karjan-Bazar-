@@ -8,30 +8,18 @@
   "display": "standalone",
   "background_color": "#e8f5ed",
   "theme_color": "#147a50",
-"icons": [
-  {
-    "src": "images/karjan-logo.png",
-    "sizes": "1254x1254",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "images/karjan-logo (2) (2).png",
-    "sizes": "250x250",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "images/11597.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "images/11711.png",
-    "sizes": "192x192",
-    "type": "image/png",
-    "purpose": "any"
-  }
-]
+  "icons": [
+    {
+      "src": "images/karjan-bazar-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/karjan-bazar-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
